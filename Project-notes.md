@@ -1,4 +1,5 @@
 **Connecting React to DB**
+
 "Roughly speaking, here's the standard flow from any web app from the client to the database:
 
 * JS code makes an AJAX call to a URL on the server
@@ -11,7 +12,11 @@
 From: https://www.reddit.com/r/reactjs/comments/95g9kl/connect_react_to_postgresql_database/
 
 **Postgres access**
+
 _sudo -u postgres psql happyhour_
+
+**Google:**
+pwa react push notifications
 
 
 

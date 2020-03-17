@@ -13,7 +13,8 @@ From: https://www.reddit.com/r/reactjs/comments/95g9kl/connect_react_to_postgres
 
 **Postgres access**
 
-_sudo -u postgres psql happyhour_
+_psql happyhour_
+
 
 **Google:**
 pwa react push notifications
